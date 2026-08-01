@@ -1,0 +1,23 @@
+# Sistema de Gestão de Saúde - Ana e Jeniffer
+
+Este projeto é um sistema completo para gestão de clínicas, incluindo agendamento, prontuário eletrônico, fila de espera e emissão de atestados.
+
+## 🔗 Links de Acesso (Sistema no Ar)
+
+- **Acesse o Sistema aqui:** [COLE_SEU_LINK_DA_VERCEL_AQUI]
+- **API (Backend):** [COLE_SEU_LINK_DO_RENDER_AQUI]
+
+## 🛠️ Tecnologias Utilizadas
+- **Frontend:** React, Vite, TypeScript, TailwindCSS.
+- **Backend:** Node.js, Express.
+- **Banco de Dados:** MySQL (Hospedado no TiDB Cloud).
+
+## 📂 Estrutura do Projeto
+- `/src`: Código fonte do Frontend.
+- `/backend`: Código do servidor Node.js.
+- `/database`: Script SQL para criação e população do banco de dados.
+
+## 👤 Logins de Teste (Senha: senha123)
+- **Admin:** admin
+- **Médico:** roberto.med
+- **Recepcionista:** carla.rec
